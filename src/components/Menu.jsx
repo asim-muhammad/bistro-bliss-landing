@@ -2,6 +2,10 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Plus, Star } from 'lucide-react'
+import friesImage from "../assets/01.jpg"
+import pizzaImage from "../assets/02.jpg"
+import linguineImage from "../assets/03.jpg"
+import lasagnaImage from "../assets/04.jpg"
 
 export default function Menu(){
     const menus = [
@@ -9,7 +13,7 @@ export default function Menu(){
             name: "Garlic Parmesan Fries", 
             price: "6.50", 
             description: "Crispy golden fries tossed in fresh garlic, parmesan, and herbs, served with our signature aioli dipping sauce.", 
-            image: "/src/assets/01.jpg",
+            image: friesImage,
             rating: 4.8,
             category: "Appetizer",
             popular: true
@@ -18,7 +22,7 @@ export default function Menu(){
             name: "Margherita Pizza", 
             price: "12.00", 
             description: "Classic thin crust pizza topped with fresh mozzarella, basil, and San Marzano tomato sauce.", 
-            image: "/src/assets/02.jpg",
+            image: pizzaImage,
             rating: 4.9,
             category: "Main Course",
             popular: true
@@ -27,7 +31,7 @@ export default function Menu(){
             name: "Seafood Linguine", 
             price: "17.00", 
             description: "Linguine pasta tossed with shrimp, mussels, calamari, and a white wine garlic sauce.", 
-            image: "/src/assets/03.jpg",
+            image: linguineImage,
             rating: 4.7,
             category: "Main Course",
             popular: false
@@ -36,7 +40,7 @@ export default function Menu(){
             name: "Vegetarian Lasagna", 
             price: "13.00", 
             description: "Layers of pasta, spinach, ricotta, and marinara sauce baked to perfection — hearty and satisfying.", 
-            image: "/src/assets/04.jpg",
+            image: lasagnaImage,
             rating: 4.6,
             category: "Main Course",
             popular: false

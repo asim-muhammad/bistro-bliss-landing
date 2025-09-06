@@ -1,6 +1,8 @@
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { ArrowRight, Star, MapPin, Clock } from 'lucide-react'
+import burgerImage from "../assets/burger.png"
+
 
 export default function Hero() {
     return (
@@ -67,7 +69,7 @@ export default function Hero() {
                         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
                             <div className="absolute inset-0 bg-gradient-to-r from-orange-400 to-orange-500 rounded-full blur-3xl opacity-20"></div>
                             <img 
-                                src="/src/assets/burger.png" 
+                                src={burgerImage} 
                                 alt="Delicious burger from Bistro Bliss"
                                 className="relative z-10 w-full h-auto object-cover rounded-2xl shadow-2xl"
                                 width={500}
